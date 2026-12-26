@@ -12,4 +12,5 @@ npm run dev
 `camera.html` and `face_shapes.html` use the camera. Browsers allow that only over HTTPS or on
 localhost, so open them through the dev server and not from disk.
 
-The demos are plain HTML pages that load their libraries from a CDN. Vite is only the dev server.
+GitHub Pages serves the `gh-pages` branch directly, without a Vite build, so the demos must stay plain
+HTML pages that load their libraries from a CDN.

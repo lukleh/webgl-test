@@ -16,8 +16,9 @@ npm install
 npm run dev
 ```
 
-`camera.html` and `face_shapes.html` use the camera. Browsers allow that only over HTTPS or on
-localhost, so open them through the dev server and not from disk.
+Open the demos through the dev server and not from disk, because browsers block JavaScript modules in
+local files. `camera.html` and `face_shapes.html` also use the camera, which browsers allow only over
+HTTPS or on localhost.
 
 GitHub Pages serves the `gh-pages` branch directly, without a Vite build, so the demos must stay plain
 HTML pages that load their libraries from a CDN.

@@ -4,6 +4,13 @@ Small WebGL demos from older experiments: https://lukleh.github.io/webgl-test/
 
 ![Cubes demo screenshot](screenshot-cubes.png)
 
+- `cubes.html`: floating textured cubes
+- `scout.html`: a small city scene
+- `face_shapes.html`: the live camera picture on 3D shapes
+- `camera.html`: a camera test
+
+To run them on your computer:
+
 ```bash
 npm install
 npm run dev
